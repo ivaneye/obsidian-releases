@@ -202,7 +202,7 @@
   },
   {
     "name": "OnePage",
-    "author": "PageClear",
+    "author": "ivaneye",
     "repo": "ivaneye/OnePage",
     "screenshot": "screenshot.png",
     "modes": ["light", "dark"]
