@@ -201,6 +201,13 @@
     "modes": ["dark", "light"]
   },
   {
+    "name": "OnePage",
+    "author": "PageClear",
+    "repo": "ivaneye/OnePage",
+    "screenshot": "screenshot.png",
+    "modes": ["light", "dark"]
+  },
+  {
     "name": "Ono Sendai",
     "author": "cannibalox",
     "repo": "cannibalox/ono-sendai_obsdn",
